@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Canvas Enterprise | Perspectives Strategic Roadmap</title>
+    <!-- Core UI Engine -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Premium Typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --inst-orange: #f3592a;
+            --inst-slate: #243342;
+            --extension-blue: #1e293b;
+            --perspectives-gold: #c5a059;
+        }
+        body { 
+            font-family: 'Outfit', sans-serif; 
+            background-color: #ffffff; 
+            color: var(--inst-slate);
+            scroll-behavior: smooth;
+        }
+        .reveal { opacity: 0; transform: translateY(20px); transition: all 0.8s ease-out; }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+        
+        .tab-nav {
+            position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+            background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px);
+            border-bottom: 1px solid #e2e8f0; padding: 1rem 2rem;
+            display: flex; justify-content: space-between; align-items: center;
+        }
+        .nav-btn { font-size: 0.75rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.1em; padding: 0.5rem 1rem; border-radius: 9999px; transition: 0.3s; }
+        .nav-btn.active { background: var(--inst-slate); color: white; }
+
+        .mission-card {
+            border-top: 8px solid var(--inst-orange);
+            background: #f8fafc;
+            padding: 2.5rem;
+            border-radius: 2rem;
+            transition: all 0.3s ease;
+        }
+        .mission-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgba(0,0,0,0.1);
+        }
+
+        .extension-badge {
+            background: var(--extension-blue);
+            color: white;
+            padding: 2rem;
+            border-radius: 2rem;
+            border: 2px solid var(--inst-orange);
+            text-align: center;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Navigation -->
+    <nav class="tab-nav">
+        <div class="flex items-center gap-2">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="#f3592a"><rect x="12" y="0" width="16.97" height="16.97" transform="rotate(45 12 0)"/></svg>
+            <span class="font-black text-xl tracking-tighter uppercase">Mission Strategy</span>
+        </div>
+        <div class="hidden md:flex gap-2">
+            <a href="#vision" class="nav-btn active">Mission Vision</a>
+            <a href="#revenue" class="nav-btn">Revenue Engines</a>
+            <a href="#leverage" class="nav-btn">The Multiplier</a>
+            <a href="#impact" class="nav-btn">Investment ROI</a>
+        </div>
+    </nav>
+
+    <main class="max-w-6xl mx-auto px-6">
+        
+        <!-- SECTION 1: MISSION ALIGNMENT & EXTENSION -->
+        <section id="vision" class="min-h-screen flex flex-col justify-center items-center text-center reveal pt-20">
+            <h1 class="text-6xl md:text-8xl font-black mb-8 leading-none tracking-tighter">
+                Infrastructure <br>for <span class="text-[#f3592a]">Independence.</span>
+            </h1>
+            <p class="text-2xl text-slate-500 max-w-4xl font-medium mb-12">
+                Empowering individuals to be involved in the management of their own lives. Moving to Enterprise isn't just a technical upgrade; it's the cutting-edge foundation for your Health, Wellness, and Quality core values.
+            </p>
+            
+            <div class="extension-badge mb-12 max-w-2xl w-full shadow-2xl">
+                <span class="text-xs font-black uppercase text-orange-500 tracking-widest block mb-3">Transition Security</span>
+                <p class="text-2xl font-bold">Contract Commitment grants a <br>Sunset Extension to August 31st</p>
+                <p class="text-sm opacity-70 mt-3 font-medium">Bypassing the June 14th shutdown to secure the June 23rd session and beyond.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 w-full max-w-4xl">
+                <div class="p-10 bg-slate-50 rounded-[2.5rem] border border-slate-100">
+                    <h3 class="text-xl font-bold mb-3 text-slate-400">Current Limitations</h3>
+                    <p class="text-slate-400 text-sm">Fragmented reporting. Manual enrollment work. Risk of data loss during FFT sunset.</p>
+                </div>
+                <div class="p-10 bg-slate-900 text-white rounded-[2.5rem] shadow-2xl">
+                    <h3 class="text-xl font-bold mb-3">Enterprise Asset</h3>
+                    <p class="text-slate-200 text-sm">300 Licensed Seats. Integrated Relias/TrueWay path. Automated reports for Human Services.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: REVENUE ENGINES (MISSION-ALIGNED) -->
+        <section id="revenue" class="py-32 reveal">
+            <div class="text-center mb-20">
+                <h2 class="text-5xl font-black mb-6">Monetizing the Infrastructure.</h2>
+                <p class="text-xl text-slate-500 max-w-3xl mx-auto italic">"Using creativity and innovation to make Perspectives a self-sustaining asset for Rhode Island."</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Model 1: Inclusive Community Nodes -->
+                <div class="mission-card">
+                    <div class="w-12 h-12 bg-orange-100 text-[#f3592a] flex items-center justify-center rounded-2xl mb-8 font-black">01</div>
+                    <h4 class="text-2xl font-black mb-4">Inclusive <br>Partner Nodes</h4>
+                    <p class="text-sm text-slate-500 leading-relaxed mb-8">Lease branded sub-accounts to local schools and businesses. You provide the ASL inclusion curriculum; they pay for access to train their frontline staff.</p>
+                    <div class="pt-6 border-t border-slate-200 flex justify-between items-center">
+                        <span class="text-xs font-black uppercase text-slate-400 uppercase">Core Value</span>
+                        <span class="text-xs font-black text-slate-900 uppercase">Community Life</span>
+                    </div>
+                </div>
+
+                <!-- Model 2: Caregiver Continuity Circles -->
+                <div class="mission-card">
+                    <div class="w-12 h-12 bg-orange-100 text-[#f3592a] flex items-center justify-center rounded-2xl mb-8 font-black">02</div>
+                    <h4 class="text-2xl font-black mb-4">Caregiver <br>Support Circles</h4>
+                    <p class="text-sm text-slate-500 leading-relaxed mb-8">Offer a facilitated "Community of Practice" for family members and caregivers. A subscription provides access to recorded practice and expert Q&A.</p>
+                    <div class="pt-6 border-t border-slate-200 flex justify-between items-center">
+                        <span class="text-xs font-black uppercase text-slate-400 uppercase">Core Value</span>
+                        <span class="text-xs font-black text-slate-900 uppercase">Independence</span>
+                    </div>
+                </div>
+
+                <!-- Model 3: Assessment-as-a-Service -->
+                <div class="mission-card">
+                    <div class="w-12 h-12 bg-orange-100 text-[#f3592a] flex items-center justify-center rounded-2xl mb-8 font-black">03</div>
+                    <h4 class="text-2xl font-black mb-4">Dignity <br>Audit Services</h4>
+                    <p class="text-sm text-slate-500 leading-relaxed mb-8">Sell external proficiency audits. External learners submit videos; Perspectives provides expert review and verified milestone certificates.</p>
+                    <div class="pt-6 border-t border-slate-200 flex justify-between items-center">
+                        <span class="text-xs font-black uppercase text-slate-400 uppercase">Core Value</span>
+                        <span class="text-xs font-black text-slate-900 uppercase">Quality</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: THE MULTIPLIER MATH -->
+        <section id="leverage" class="py-32 bg-slate-900 text-white rounded-[5rem] px-16 reveal">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+                <div>
+                    <h2 class="text-6xl font-black mb-8 leading-tight">Unlocking <br>Sustainability.</h2>
+                    <p class="text-xl text-slate-300 mb-12 font-medium">
+                        Perspectives current use is 180 seats. Jennifer has negotiated 300 licenses for your baseline spend. This creates a high-margin "Innovation Buffer."
+                    </p>
+                    <div class="space-y-6">
+                        <div class="flex items-center gap-4 p-6 bg-white/5 rounded-2xl border border-white/10">
+                            <div class="w-12 h-12 bg-[#f3592a] text-white flex items-center justify-center rounded-xl font-black">180</div>
+                            <span class="text-sm font-bold uppercase tracking-widest text-slate-400">Current Student Load</span>
+                        </div>
+                        <div class="flex items-center gap-4 p-6 bg-white/5 rounded-2xl border border-white/10">
+                            <div class="w-12 h-12 bg-white text-slate-900 flex items-center justify-center rounded-xl font-black">120</div>
+                            <span class="text-sm font-bold uppercase tracking-widest text-slate-400">Growth & Revenue Buffer</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white p-12 rounded-[4rem] text-center shadow-3xl">
+                    <h4 class="text-xs font-black uppercase text-slate-400 tracking-[0.4em] mb-12">Profit Wedge</h4>
+                    <div class="flex flex-col items-center gap-2 mb-12">
+                        <span class="text-8xl font-black text-slate-900">48.9%</span>
+                        <span class="text-lg font-bold text-slate-400">Negotiated Savings Achieved</span>
+                    </div>
+                    <p class="text-slate-500 font-medium leading-relaxed">
+                        By charging B2B partners just $14.10 above the internal unit cost, every surplus license offsets your implementation investment.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4: FINANCIAL ROI -->
+        <section id="impact" class="py-40 text-center reveal mb-20">
+            <h3 class="text-8xl font-black mb-24 leading-none tracking-tighter">Investment <br><span class="text-[#f3592a]">Integrity.</span></h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 max-w-6xl mx-auto">
+                <div class="p-8 border-t-4 border-slate-100">
+                    <span class="block text-4xl font-black text-slate-900">$5,005.50</span>
+                    <p class="text-[10px] font-black uppercase tracking-[0.2em] text-slate-400 mt-3">Platform Spend (Y1)</p>
+                </div>
+                <div class="p-8 border-t-4 border-[#f3592a]">
+                    <span class="block text-4xl font-black text-[#f3592a]">$4,450.68</span>
+                    <p class="text-[10px] font-black uppercase tracking-[0.2em] text-slate-400 mt-3">One-Time Implementation</p>
+                </div>
+                <div class="p-8 border-t-4 border-slate-100">
+                    <span class="block text-4xl font-black text-slate-900">$27.60</span>
+                    <p class="text-[10px] font-black uppercase tracking-[0.2em] text-slate-400 mt-3">Public Unit Value</p>
+                </div>
+                <div class="p-8 border-t-4 border-slate-100">
+                    <span class="block text-4xl font-black text-slate-900">Aug 31</span>
+                    <p class="text-[10px] font-black uppercase tracking-[0.2em] text-slate-400 mt-3">Transition Window</p>
+                </div>
+            </div>
+            <div class="mt-24 p-16 bg-slate-50 rounded-[4rem] border border-slate-100 text-left max-w-4xl mx-auto shadow-sm">
+                <h5 class="text-2xl font-black mb-6">Managerial Synthesis</h5>
+                <p class="text-lg text-slate-600 font-medium leading-relaxed">
+                    By investing in the Enterprise ecosystem, Perspectives Corporation aligns with its 1977 legacy of creativity and risk-taking. <strong>Selling just 100 surplus seats to community partners at the $27.60 market rate covers 60 percent of your total Year 1 costs.</strong> This transforms a required technical migration into a self-sustaining tool for Rhode Island's disabled community.
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="py-32 bg-slate-50 text-center border-t border-gray-100">
+        <div class="max-w-4xl mx-auto px-10">
+            <div class="flex items-center justify-center mb-10">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="#F3592A" class="mr-3"><rect x="12" y="0" width="16.97" height="16.97" transform="rotate(45 12 0)"/></svg>
+                <span class="text-lg font-black tracking-widest text-slate-900 uppercase">PERSPECTIVES x INSTRUCTURE</span>
+            </div>
+            <p class="text-xs font-black text-gray-400 uppercase tracking-[0.6em]">A 2026 Strategy for Independence and Dignity</p>
+        </div>
+    </footer>
+
+    <script>
+        const obs = new IntersectionObserver((es) => {
+            es.forEach(e => { if (e.isIntersecting) e.target.classList.add('active'); });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+    </script>
+</body>
+</html>
